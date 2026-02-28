@@ -1,3 +1,6 @@
+# Ai use
+I want to get ahead of this outright, I mostly vibe coded this for fun to see if it would work, as it's been a feature I have wanted to see for a while. It seems to work just fine, but since I have very little personal experience in working with quickshell or dms plugins in general I can't guarantee it's not poorly built. Looking at it though it seems reasonable, do with this information what you will :) 
+
 # Brightness Scheduler
 
 A [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) daemon plugin that automatically sets all connected monitor brightness at two configurable times each day.
