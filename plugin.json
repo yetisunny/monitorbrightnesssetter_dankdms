@@ -1,12 +1,13 @@
 {
   "id": "brightnessScheduler",
   "name": "Brightness Scheduler",
-  "description": "Automatically sets all monitor brightness at two fixed times each day.",
+  "description": "Automatically sets all monitor brightness at two fixed times each day — one for morning, one for night. Applies the correct brightness on startup and after wake-from-sleep.",
   "version": "1.0.0",
-  "author": "DankMaterialShell",
+  "author": "Luuk van der Heijden",
   "icon": "brightness_auto",
   "type": "daemon",
   "component": "./BrightnessScheduler.qml",
   "settings": "./BrightnessSchedulerSettings.qml",
+  "requires_dms": ">=1.0.0",
   "permissions": ["settings_read", "settings_write"]
 }
