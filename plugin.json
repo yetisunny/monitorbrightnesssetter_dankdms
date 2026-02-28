@@ -1,0 +1,12 @@
+{
+  "id": "brightnessScheduler",
+  "name": "Brightness Scheduler",
+  "description": "Automatically sets all monitor brightness at two fixed times each day.",
+  "version": "1.0.0",
+  "author": "DankMaterialShell",
+  "icon": "brightness_auto",
+  "type": "daemon",
+  "component": "./BrightnessScheduler.qml",
+  "settings": "./BrightnessSchedulerSettings.qml",
+  "permissions": ["settings_read", "settings_write"]
+}
